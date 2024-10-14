@@ -3,4 +3,4 @@ WORKDIR /usr/src/app
 COPY . .
 RUN pip install --no-cache-dir flask
 EXPOSE 8090
-CMD ["python", "html.py"]
+CMD ["python", "app.py"]
